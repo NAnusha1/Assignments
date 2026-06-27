@@ -23,6 +23,13 @@
    let locationLongitude : number = -122.4194;
    console.log(`Coordinates of a location (latitude, longitude): ${locationLatitude} , ${locationLongitude}`)
 
+   //using object concept
+   let locationdetails={
+      "latitude": 37.7749,
+      "longitude" : -122.4194
+   }
+   console.log(`Coordinates of a location (latitude, longitude): ${locationdetails.latitude} , ${locationdetails.longitude}`)
+
    //Person's marital status: true or false
    let  maritalStatus : boolean = false;
    console.log(`Person's marital status: ${maritalStatus}`);
